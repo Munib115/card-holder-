@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Flat card silhouette centered within 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#F6F5F1"
+        android:pathData="M29,34L79,34A4,4 0,0 1,83 38L83,70A4,4 0,0 1,79 74L29,74A4,4 0,0 1,25 70L25,38A4,4 0,0 1,29 34Z" />
+    <!-- Photo placeholder box -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M33,44L47,44A2,2 0,0 1,49 46L49,62A2,2 0,0 1,47 64L33,64A2,2 0,0 1,31 62L31,46A2,2 0,0 1,33 44Z" />
+    <!-- Text lines -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M54,46L75,46A1.5,1.5 0,0 1,76.5 47.5L76.5,48.5A1.5,1.5 0,0 1,75 50L54,50A1.5,1.5 0,0 1,52.5 48.5L52.5,47.5A1.5,1.5 0,0 1,54 46Z" />
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M54,53L71,53A1.5,1.5 0,0 1,72.5 54.5L72.5,55.5A1.5,1.5 0,0 1,71 57L54,57A1.5,1.5 0,0 1,52.5 55.5L52.5,54.5A1.5,1.5 0,0 1,54 53Z" />
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M54,60L65,60A1.5,1.5 0,0 1,66.5 61.5L66.5,62.5A1.5,1.5 0,0 1,65 64L54,64A1.5,1.5 0,0 1,52.5 62.5L52.5,61.5A1.5,1.5 0,0 1,54 60Z" />
+</vector>

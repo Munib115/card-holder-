@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">کارڈ رکھو</string>
+
+    <!-- Common -->
+    <string name="action_back">واپس</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="action_confirm">تصدیق کریں</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_edit">ترمیم کریں</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_done">ہو گیا</string>
+    <string name="action_continue">آگے بڑھیں</string>
+    <string name="action_skip">ابھی نہیں</string>
+    <string name="action_close">بند کریں</string>
+    <string name="action_retry">دوبارہ کوشش کریں</string>
+    <string name="action_ok">ٹھیک ہے</string>
+    <string name="action_copy">کاپی کریں</string>
+    <string name="copied_to_clipboard">کلپ بورڈ پر کاپی ہو گیا</string>
+
+    <!-- Card types -->
+    <string name="card_type_cnic">قومی شناختی کارڈ</string>
+    <string name="card_type_driving_licence">ڈرائیونگ لائسنس</string>
+    <string name="card_type_student">یونیورسٹی / طلبہ کارڈ</string>
+    <string name="card_type_passport">پاسپورٹ</string>
+    <string name="card_type_employee">ملازم کارڈ</string>
+    <string name="card_type_vehicle_reg">گاڑی کی رجسٹریشن</string>
+    <string name="card_type_health_insurance">صحت بیمہ</string>
+    <string name="card_type_other">دیگر</string>
+
+    <!-- Onboarding / First launch -->
+    <string name="onboarding_title">کارڈ رکھو</string>
+    <string name="onboarding_subtitle">آپ کے شناختی اور دستاویزی کارڈز کے لیے ایک نجی آف لائن والٹ۔</string>
+    <string name="onboarding_point_offline">مکمل طور پر آف لائن کام کرتی ہے۔ نہ اکاؤنٹ، نہ کلاؤڈ، نہ انٹرنیٹ۔</string>
+    <string name="onboarding_point_encrypted">تصاویر اور تفصیلات آپ کے پن اور فنگر پرنٹ سے اسی فون پر محفوظ رہتی ہیں۔</string>
+    <string name="onboarding_point_backup">خودکار بیک اپ نہیں ہے۔ کارڈز محفوظ رکھنے کے لیے بیک اپ فائل بنائیں۔</string>
+    <string name="onboarding_get_started">ایپ پن بنائیں</string>
+
+    <string name="pin_create_title">6 ہندسوں کا پن بنائیں</string>
+    <string name="pin_create_subtitle">اپنے کارڈز مقفل کرنے کے لیے 6 ہندسوں کا پن منتخب کریں۔</string>
+    <string name="pin_confirm_title">پن کی تصدیق کریں</string>
+    <string name="pin_confirm_subtitle">وہی 6 ہندسوں کا پن دوبارہ درج کریں۔</string>
+    <string name="pin_mismatch_error">پن آپس میں نہیں ملتے۔ دوبارہ کوشش کریں۔</string>
+    <string name="pin_too_short_error">6 ہندسے درج کریں۔</string>
+    <string name="pin_digits_label">6 میں سے %1$d ہندسے درج</string>
+    <string name="pin_delete_digit">ہندسہ مٹائیں</string>
+
+    <string name="fingerprint_setup_title">فنگر پرنٹ فعال کریں</string>
+    <string name="fingerprint_setup_subtitle">ہر بار پن لکھنے کے بجائے فنگر پرنٹ سے فوراً اپنے کارڈز کھولیں۔</string>
+    <string name="fingerprint_enable_button">فنگر پرنٹ فعال کریں</string>
+    <string name="fingerprint_unavailable">اس فون پر فنگر پرنٹ سیٹ اپ نہیں ہے۔ آپ پن استعمال کر سکتے ہیں اور بعد میں ترتیبات میں فعال کر سکتے ہیں۔</string>
+    <string name="fingerprint_prompt_title">کارڈ رکھو</string>
+    <string name="fingerprint_prompt_setup_subtitle">تیز ان لاک فعال کرنے کے لیے فنگر پرنٹ کی تصدیق کریں</string>
+    <string name="fingerprint_prompt_unlock_subtitle">کھولنے کے لیے فنگر پرنٹ سینسر کو چھوئیں</string>
+    <string name="fingerprint_prompt_negative">ایپ پن استعمال کریں</string>
+    <string name="fingerprint_setup_failed">فنگر پرنٹ فعال نہ ہو سکا۔ دوبارہ کوشش کریں یا پن کے ساتھ آگے بڑھیں۔</string>
+    <string name="fingerprint_invalidated">اس فون پر فنگر پرنٹ تبدیل ہو گئے ہیں۔ کھولنے کے لیے پن درج کریں اور فنگر پرنٹ دوبارہ فعال کریں۔</string>
+    <string name="fingerprint_re_enable_prompt">فنگر پرنٹ تبدیل ہونے کی وجہ سے ری سیٹ ہو گیا ہے۔ کیا آپ اسے دوبارہ فعال کرنا چاہتے ہیں؟</string>
+
+    <!-- Lock screen -->
+    <string name="lock_title">مقفل</string>
+    <string name="lock_enter_pin">اپنا 6 ہندسوں کا ایپ پن درج کریں</string>
+    <string name="lock_use_pin">ایپ پن استعمال کریں</string>
+    <string name="lock_use_fingerprint">فنگر پرنٹ استعمال کریں</string>
+    <string name="lock_wrong_pin">غلط پن۔</string>
+    <string name="lock_wait_seconds">بہت سی غلط کوششیں۔ %1$s بعد دوبارہ کوشش کریں۔</string>
+    <string name="lock_biometric_failed">فنگر پرنٹ کی شناخت نہیں ہو سکی۔</string>
+    <string name="lock_biometric_lockout">فنگر پرنٹ عارضی طور پر بند ہے۔ ایپ پن استعمال کریں۔</string>
+
+    <!-- Home -->
+    <string name="home_title">کارڈز</string>
+    <string name="home_search_hint">کارڈ تلاش کریں</string>
+    <string name="home_add_card">کارڈ شامل کریں</string>
+    <string name="home_settings">ترتیبات</string>
+    <string name="home_empty_title">ابھی کوئی کارڈ محفوظ نہیں</string>
+    <string name="home_empty_subtitle">شناختی کارڈ، لائسنس یا دیگر دستاویز محفوظ کرنے کے لیے کارڈ شامل کریں دبائیں۔</string>
+    <string name="home_no_matches">آپ کی تلاش سے کوئی کارڈ نہیں ملا۔</string>
+    <string name="home_pinned">اوپر پن کیے گئے</string>
+    <string name="home_all_cards">تمام کارڈز</string>
+    <string name="home_pin_card">اوپر پن کریں</string>
+    <string name="home_unpin_card">پن ہٹائیں</string>
+    <string name="home_clear_search">تلاش صاف کریں</string>
+
+    <!-- Expiry labels -->
+    <string name="expiry_expired">میعاد ختم</string>
+    <string name="expiry_soon">جلد ختم ہو گا</string>
+    <string name="expiry_label">میعاد: %1$s</string>
+
+    <!-- Add / Edit Card -->
+    <string name="add_card_title">کارڈ شامل کریں</string>
+    <string name="edit_card_title">کارڈ میں ترمیم کریں</string>
+    <string name="card_type_label">کارڈ کی قسم</string>
+    <string name="custom_type_label">کارڈ کی اپنی قسم</string>
+    <string name="custom_type_hint">مثلاً: لائبریری کارڈ</string>
+    <string name="card_title_label">عنوان</string>
+    <string name="card_title_hint">مثلاً: میرا شناختی کارڈ</string>
+    <string name="card_holder_label">مالک کا نام (اختیاری)</string>
+    <string name="card_number_label">کارڈ نمبر (اختیاری)</string>
+    <string name="card_expiry_label">تاریخِ تنسیخ (اختیاری)</string>
+    <string name="card_expiry_pick">تاریخ منتخب کریں</string>
+    <string name="card_expiry_clear">صاف کریں</string>
+    <string name="card_front_label">سامنے والا رخ</string>
+    <string name="card_back_label">پچھلا رخ (اختیاری)</string>
+    <string name="card_capture_photo">کیمرہ</string>
+    <string name="card_import_photo">گیلری</string>
+    <string name="card_retake_photo">تبدیل کریں</string>
+    <string name="card_remove_photo">ہٹائیں</string>
+    <string name="card_crop_rotate">کراپ / گھمائیں</string>
+    <string name="card_side_added">تصویر شامل ہے</string>
+    <string name="card_side_missing">ابھی تصویر نہیں</string>
+    <string name="card_error_title_required">کارڈ کا عنوان درج کریں۔</string>
+    <string name="card_error_custom_type_required">کارڈ کی قسم کا نام درج کریں۔</string>
+    <string name="card_error_front_required">کارڈ کے سامنے کی تصویر شامل کریں۔</string>
+    <string name="card_error_save_failed">کارڈ محفوظ نہ ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="card_error_load_image">منتخب تصویر نہیں پڑھی جا سکی۔</string>
+    <string name="card_camera_permission_needed">تصویر لینے کے لیے کیمرے کی اجازت درکار ہے۔ آپ گیلری سے بھی تصویر منتخب کر سکتے ہیں۔</string>
+    <string name="card_camera_unavailable">اس فون پر کیمرہ دستیاب نہیں ہے۔ گیلری سے تصویر شامل کریں۔</string>
+    <string name="card_pin_checkbox">اوپر پن کریں</string>
+    <string name="card_saving">انکرپٹ اور محفوظ ہو رہا ہے…</string>
+
+    <!-- Camera -->
+    <string name="camera_title_front">سامنے کی تصویر لیں</string>
+    <string name="camera_title_back">پیچھے کی تصویر لیں</string>
+    <string name="camera_hint">کارڈ کو فریم کے اندر رکھیں</string>
+    <string name="camera_shutter">تصویر لیں</string>
+    <string name="camera_flash_toggle">فلیش</string>
+    <string name="camera_capture_failed">تصویر نہیں لی جا سکی۔ دوبارہ کوشش کریں۔</string>
+
+    <!-- Crop / Rotate -->
+    <string name="crop_title">کراپ اور گھمائیں</string>
+    <string name="crop_rotate_left">بائیں گھمائیں</string>
+    <string name="crop_rotate_right">دائیں گھمائیں</string>
+    <string name="crop_reset">دوبارہ سیٹ کریں</string>
+    <string name="crop_hint">کراپ کرنے کے لیے کونے یا فریم گھسیٹیں</string>
+    <string name="crop_apply">لاگو کریں</string>
+    <string name="crop_handle_top_left">اوپر بائیں ہینڈل</string>
+    <string name="crop_handle_top_right">اوپر دائیں ہینڈل</string>
+    <string name="crop_handle_bottom_left">نیچے بائیں ہینڈل</string>
+    <string name="crop_handle_bottom_right">نیچے دائیں ہینڈل</string>
+
+    <!-- Card View -->
+    <string name="view_front">سامنے</string>
+    <string name="view_back">پیچھے</string>
+    <string name="view_flip_to_back">پچھلا رخ دیکھیں</string>
+    <string name="view_flip_to_front">سامنے والا رخ دیکھیں</string>
+    <string name="view_no_back">پچھلے رخ کی تصویر محفوظ نہیں</string>
+    <string name="view_brightness_on">عام روشنی</string>
+    <string name="view_brightness_off">مکمل روشنی</string>
+    <string name="view_holder_label">نام</string>
+    <string name="view_number_label">نمبر</string>
+    <string name="view_expiry_label">میعاد</string>
+    <string name="view_delete_title">کارڈ حذف کریں؟</string>
+    <string name="view_delete_message">اس سے %1$s کی انکرپٹ شدہ تصاویر اور تفصیلات مستقل طور پر حذف ہو جائیں گی۔</string>
+    <string name="view_card_image_front">%1$s کے سامنے کی تصویر</string>
+    <string name="view_card_image_back">%1$s کے پیچھے کی تصویر</string>
+    <string name="view_not_found">کارڈ نہیں ملا۔</string>
+    <string name="view_zoom_hint">زوم کے لیے دو انگلیوں سے پھیلائیں یا دو بار دبائیں</string>
+    <string name="view_decrypt_error">یہ تصویر کھولی نہیں جا سکی۔</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_security">سیکیورٹی</string>
+    <string name="settings_change_pin">ایپ پن تبدیل کریں</string>
+    <string name="settings_fingerprint">فنگر پرنٹ ان لاک</string>
+    <string name="settings_fingerprint_enabled">فعال</string>
+    <string name="settings_fingerprint_disabled">بند</string>
+    <string name="settings_fingerprint_not_available">اس فون پر دستیاب نہیں</string>
+    <string name="settings_auto_lock">خودکار لاک</string>
+    <string name="settings_lock_now">ابھی مقفل کریں</string>
+    <string name="lock_timeout_immediate">فوراً</string>
+    <string name="lock_timeout_30s">30 سیکنڈ بعد</string>
+    <string name="lock_timeout_1m">1 منٹ بعد</string>
+    <string name="lock_timeout_5m">5 منٹ بعد</string>
+
+    <string name="settings_section_appearance">ظاہری شکل</string>
+    <string name="settings_language">زبان</string>
+    <string name="lang_system">سسٹم کی زبان</string>
+    <string name="lang_english">English</string>
+    <string name="lang_urdu">اردو</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="theme_system">سسٹم کے مطابق</string>
+    <string name="theme_light">ہلکا</string>
+    <string name="theme_dark">گہرا</string>
+
+    <string name="settings_section_backup">بیک اپ</string>
+    <string name="settings_backup_warning">اگر آپ بیک اپ کے بغیر ایپ ہٹا دیں یا فون گم ہو جائے تو تمام کارڈز مستقل طور پر ضائع ہو جائیں گے۔</string>
+    <string name="settings_export_backup">انکرپٹ شدہ بیک اپ محفوظ کریں</string>
+    <string name="settings_import_backup">بیک اپ بحال کریں</string>
+    <string name="backup_password_label">بیک اپ پاس ورڈ</string>
+    <string name="backup_password_confirm_label">پاس ورڈ کی تصدیق کریں</string>
+    <string name="backup_password_hint">کم از کم 8 حروف</string>
+    <string name="backup_password_short">پاس ورڈ کم از کم 8 حروف کا ہونا چاہیے۔</string>
+    <string name="backup_password_mismatch">پاس ورڈ آپس میں نہیں ملتے۔</string>
+    <string name="backup_export_title">بیک اپ بنائیں</string>
+    <string name="backup_export_desc">تمام کارڈز ایک پاس ورڈ سے محفوظ فائل میں محفوظ کریں۔ یہ پاس ورڈ یاد رکھیں، اسے واپس حاصل نہیں کیا جا سکتا۔</string>
+    <string name="backup_import_title">بیک اپ بحال کریں</string>
+    <string name="backup_import_desc">بیک اپ فائل کا پاس ورڈ درج کریں۔ بحال شدہ کارڈز آپ کے والٹ میں شامل ہو جائیں گے۔</string>
+    <string name="backup_import_replace_label">موجودہ کارڈز تبدیل کریں</string>
+    <string name="backup_export_success">بیک اپ محفوظ ہو گیا (%1$d کارڈز)۔</string>
+    <string name="backup_export_failed">بیک اپ فائل محفوظ نہ ہو سکی۔</string>
+    <string name="backup_import_success">%1$d کارڈز بحال ہو گئے۔</string>
+    <string name="backup_import_wrong_password">غلط پاس ورڈ یا خراب بیک اپ فائل۔</string>
+    <string name="backup_working">کام جاری ہے…</string>
+
+    <string name="settings_section_data">ڈیٹا</string>
+    <string name="settings_erase_all">تمام ڈیٹا مٹائیں</string>
+    <string name="erase_confirm_title">تمام ڈیٹا مٹائیں؟</string>
+    <string name="erase_confirm_message">اس سے تمام کارڈز، انکرپٹ شدہ تصاویر، آپ کا پن اور کیز اس فون سے مستقل حذف ہو جائیں گی۔</string>
+    <string name="erase_confirm_action">سب کچھ مٹائیں</string>
+
+    <!-- Change PIN -->
+    <string name="change_pin_current_title">موجودہ پن</string>
+    <string name="change_pin_current_subtitle">اپنا موجودہ 6 ہندسوں کا پن درج کریں۔</string>
+    <string name="change_pin_new_title">نیا پن</string>
+    <string name="change_pin_new_subtitle">نیا 6 ہندسوں کا پن منتخب کریں۔</string>
+    <string name="change_pin_success">پن تبدیل ہو گیا۔</string>
+    <string name="change_pin_failed">پن تبدیل نہ ہو سکا۔</string>
+
+    <!-- About -->
+    <string name="settings_section_about">معلومات</string>
+    <string name="settings_offline_note">آف لائن ایپ • انٹرنیٹ کی اجازت نہیں • مقامی طور پر محفوظ</string>
+    <string name="settings_version">ورژن %1$s</string>
+</resources>

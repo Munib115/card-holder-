@@ -1,0 +1,6 @@
+{
+  "name": "Card Rakho",
+  "description": "A private offline card wallet encrypted on device with English and Urdu support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_green">#FF1B4D3E</color>
+    <color name="accent_green_light">#FF2D6A56</color>
+    <color name="off_white">#FFF6F5F1</color>
+    <color name="near_black">#FF111211</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

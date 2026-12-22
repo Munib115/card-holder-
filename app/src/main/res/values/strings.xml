@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">Card Rakho</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_done">Done</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Not now</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_ok">OK</string>
+    <string name="action_copy">Copy</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Card types -->
+    <string name="card_type_cnic">CNIC</string>
+    <string name="card_type_driving_licence">Driving Licence</string>
+    <string name="card_type_student">University / Student Card</string>
+    <string name="card_type_passport">Passport</string>
+    <string name="card_type_employee">Employee Card</string>
+    <string name="card_type_vehicle_reg">Vehicle Registration</string>
+    <string name="card_type_health_insurance">Health Insurance</string>
+    <string name="card_type_other">Other</string>
+
+    <!-- Onboarding / First launch -->
+    <string name="onboarding_title">Card Rakho</string>
+    <string name="onboarding_subtitle">A private offline wallet for your ID and document cards.</string>
+    <string name="onboarding_point_offline">Works completely offline. No account, no cloud, no internet access.</string>
+    <string name="onboarding_point_encrypted">Photos and details are encrypted on this phone with your PIN and fingerprint.</string>
+    <string name="onboarding_point_backup">No automatic backup. Keep an encrypted backup file so you do not lose your cards.</string>
+    <string name="onboarding_get_started">Set up app PIN</string>
+
+    <string name="pin_create_title">Create 6-digit PIN</string>
+    <string name="pin_create_subtitle">Choose a 6-digit PIN to lock your cards.</string>
+    <string name="pin_confirm_title">Confirm PIN</string>
+    <string name="pin_confirm_subtitle">Enter the same 6-digit PIN again.</string>
+    <string name="pin_mismatch_error">PINs do not match. Try again.</string>
+    <string name="pin_too_short_error">Enter 6 digits.</string>
+    <string name="pin_digits_label">Entered %1$d of 6 digits</string>
+    <string name="pin_delete_digit">Delete digit</string>
+
+    <string name="fingerprint_setup_title">Enable fingerprint</string>
+    <string name="fingerprint_setup_subtitle">Open your cards quickly using your fingerprint instead of typing your PIN each time.</string>
+    <string name="fingerprint_enable_button">Enable fingerprint</string>
+    <string name="fingerprint_unavailable">Fingerprint is not set up on this phone. You can use your app PIN and turn on fingerprint later in Settings.</string>
+    <string name="fingerprint_prompt_title">Card Rakho</string>
+    <string name="fingerprint_prompt_setup_subtitle">Confirm your fingerprint to enable quick unlock</string>
+    <string name="fingerprint_prompt_unlock_subtitle">Touch the fingerprint sensor to unlock</string>
+    <string name="fingerprint_prompt_negative">Use app PIN</string>
+    <string name="fingerprint_setup_failed">Could not enable fingerprint. You can try again or continue with your PIN.</string>
+    <string name="fingerprint_invalidated">Fingerprints on this phone changed. Enter your app PIN to unlock and set up fingerprint again.</string>
+    <string name="fingerprint_re_enable_prompt">Fingerprint was reset because your enrolled fingerprints changed. Would you like to enable it again?</string>
+
+    <!-- Lock screen -->
+    <string name="lock_title">Locked</string>
+    <string name="lock_enter_pin">Enter your 6-digit app PIN</string>
+    <string name="lock_use_pin">Use app PIN</string>
+    <string name="lock_use_fingerprint">Use fingerprint</string>
+    <string name="lock_wrong_pin">Wrong PIN.</string>
+    <string name="lock_wait_seconds">Too many attempts. Try again in %1$s.</string>
+    <string name="lock_biometric_failed">Fingerprint not recognised.</string>
+    <string name="lock_biometric_lockout">Fingerprint locked out. Use your app PIN.</string>
+
+    <!-- Home -->
+    <string name="home_title">Cards</string>
+    <string name="home_search_hint">Search cards</string>
+    <string name="home_add_card">Add card</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_empty_title">No cards saved yet</string>
+    <string name="home_empty_subtitle">Tap Add card to save a photo of your CNIC, licence, or other document.</string>
+    <string name="home_no_matches">No cards match your search.</string>
+    <string name="home_pinned">Pinned</string>
+    <string name="home_all_cards">All cards</string>
+    <string name="home_pin_card">Pin to top</string>
+    <string name="home_unpin_card">Unpin</string>
+    <string name="home_clear_search">Clear search</string>
+
+    <!-- Expiry labels -->
+    <string name="expiry_expired">Expired</string>
+    <string name="expiry_soon">Expires soon</string>
+    <string name="expiry_label">Expires %1$s</string>
+
+    <!-- Add / Edit Card -->
+    <string name="add_card_title">Add card</string>
+    <string name="edit_card_title">Edit card</string>
+    <string name="card_type_label">Card type</string>
+    <string name="custom_type_label">Custom card type</string>
+    <string name="custom_type_hint">For example: Library Card</string>
+    <string name="card_title_label">Title</string>
+    <string name="card_title_hint">For example: My CNIC</string>
+    <string name="card_holder_label">Holder name (optional)</string>
+    <string name="card_number_label">Card number (optional)</string>
+    <string name="card_expiry_label">Expiry date (optional)</string>
+    <string name="card_expiry_pick">Choose date</string>
+    <string name="card_expiry_clear">Clear</string>
+    <string name="card_front_label">Front</string>
+    <string name="card_back_label">Back (optional)</string>
+    <string name="card_capture_photo">Camera</string>
+    <string name="card_import_photo">Gallery</string>
+    <string name="card_retake_photo">Replace</string>
+    <string name="card_remove_photo">Remove</string>
+    <string name="card_crop_rotate">Crop / Rotate</string>
+    <string name="card_side_added">Photo added</string>
+    <string name="card_side_missing">No photo yet</string>
+    <string name="card_error_title_required">Enter a title for this card.</string>
+    <string name="card_error_custom_type_required">Enter a name for this card type.</string>
+    <string name="card_error_front_required">Add a front photo of the card.</string>
+    <string name="card_error_save_failed">Could not save the card. Try again.</string>
+    <string name="card_error_load_image">Could not read the selected photo.</string>
+    <string name="card_camera_permission_needed">Camera permission is needed to take a photo. You can also import from gallery.</string>
+    <string name="card_camera_unavailable">No camera is available on this device. Use gallery import instead.</string>
+    <string name="card_pin_checkbox">Pin to top</string>
+    <string name="card_saving">Encrypting and saving…</string>
+
+    <!-- Camera -->
+    <string name="camera_title_front">Capture front</string>
+    <string name="camera_title_back">Capture back</string>
+    <string name="camera_hint">Fit the card inside the frame</string>
+    <string name="camera_shutter">Take photo</string>
+    <string name="camera_flash_toggle">Toggle flash</string>
+    <string name="camera_capture_failed">Failed to take photo. Try again.</string>
+
+    <!-- Crop / Rotate -->
+    <string name="crop_title">Crop and rotate</string>
+    <string name="crop_rotate_left">Rotate left</string>
+    <string name="crop_rotate_right">Rotate right</string>
+    <string name="crop_reset">Reset</string>
+    <string name="crop_hint">Drag the handles or frame to crop</string>
+    <string name="crop_apply">Apply</string>
+    <string name="crop_handle_top_left">Top left crop handle</string>
+    <string name="crop_handle_top_right">Top right crop handle</string>
+    <string name="crop_handle_bottom_left">Bottom left crop handle</string>
+    <string name="crop_handle_bottom_right">Bottom right crop handle</string>
+
+    <!-- Card View -->
+    <string name="view_front">Front</string>
+    <string name="view_back">Back</string>
+    <string name="view_flip_to_back">Show back</string>
+    <string name="view_flip_to_front">Show front</string>
+    <string name="view_no_back">No back photo saved</string>
+    <string name="view_brightness_on">Normal brightness</string>
+    <string name="view_brightness_off">Full brightness</string>
+    <string name="view_holder_label">Holder</string>
+    <string name="view_number_label">Number</string>
+    <string name="view_expiry_label">Expiry</string>
+    <string name="view_delete_title">Delete card?</string>
+    <string name="view_delete_message">This permanently deletes the encrypted photos and details for %1$s.</string>
+    <string name="view_card_image_front">Front photo of %1$s</string>
+    <string name="view_card_image_back">Back photo of %1$s</string>
+    <string name="view_not_found">Card could not be found.</string>
+    <string name="view_zoom_hint">Pinch or double-tap to zoom</string>
+    <string name="view_decrypt_error">Could not decrypt this card image.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_security">Security</string>
+    <string name="settings_change_pin">Change app PIN</string>
+    <string name="settings_fingerprint">Fingerprint unlock</string>
+    <string name="settings_fingerprint_enabled">Enabled</string>
+    <string name="settings_fingerprint_disabled">Off</string>
+    <string name="settings_fingerprint_not_available">Not available on this phone</string>
+    <string name="settings_auto_lock">Auto-lock</string>
+    <string name="settings_lock_now">Lock now</string>
+    <string name="lock_timeout_immediate">Immediately</string>
+    <string name="lock_timeout_30s">After 30 seconds</string>
+    <string name="lock_timeout_1m">After 1 minute</string>
+    <string name="lock_timeout_5m">After 5 minutes</string>
+
+    <string name="settings_section_appearance">Display</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_urdu">اردو</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="settings_section_backup">Backup</string>
+    <string name="settings_backup_warning">If you uninstall this app or lose your phone without a backup, all saved cards are lost permanently.</string>
+    <string name="settings_export_backup">Export encrypted backup</string>
+    <string name="settings_import_backup">Restore encrypted backup</string>
+    <string name="backup_password_label">Backup password</string>
+    <string name="backup_password_confirm_label">Confirm password</string>
+    <string name="backup_password_hint">At least 8 characters</string>
+    <string name="backup_password_short">Password must be at least 8 characters.</string>
+    <string name="backup_password_mismatch">Passwords do not match.</string>
+    <string name="backup_export_title">Export backup</string>
+    <string name="backup_export_desc">Save all cards into one password-encrypted file. Keep this password safe — it cannot be recovered.</string>
+    <string name="backup_import_title">Restore backup</string>
+    <string name="backup_import_desc">Enter the password for the backup file. Restored cards will be added to your wallet.</string>
+    <string name="backup_import_replace_label">Replace existing cards</string>
+    <string name="backup_export_success">Backup saved (%1$d cards).</string>
+    <string name="backup_export_failed">Could not save backup file.</string>
+    <string name="backup_import_success">Restored %1$d cards.</string>
+    <string name="backup_import_wrong_password">Wrong password or damaged backup file.</string>
+    <string name="backup_working">Working…</string>
+
+    <string name="settings_section_data">Data</string>
+    <string name="settings_erase_all">Erase all data</string>
+    <string name="erase_confirm_title">Erase all data?</string>
+    <string name="erase_confirm_message">This deletes all cards, encrypted images, your PIN, and keys from this phone. This cannot be undone.</string>
+    <string name="erase_confirm_action">Erase everything</string>
+
+    <!-- Change PIN -->
+    <string name="change_pin_current_title">Current PIN</string>
+    <string name="change_pin_current_subtitle">Enter your current 6-digit PIN.</string>
+    <string name="change_pin_new_title">New PIN</string>
+    <string name="change_pin_new_subtitle">Choose a new 6-digit PIN.</string>
+    <string name="change_pin_success">PIN updated.</string>
+    <string name="change_pin_failed">Could not update PIN.</string>
+
+    <!-- About -->
+    <string name="settings_section_about">About</string>
+    <string name="settings_offline_note">Offline app • No internet permission • Encrypted locally</string>
+    <string name="settings_version">Version %1$s</string>
+</resources>
